@@ -1,0 +1,33 @@
+producto,categoria,precio,valoracion,popularidad
+Audifonos Bluetooth,tecnologia,120,4.4,78
+Teclado inalambrico,tecnologia,85,4.2,64
+Mouse ergonomico,tecnologia,45,4.1,70
+Monitor HD,tecnologia,320,4.6,88
+Parlante portatil,tecnologia,95,4.3,73
+Smartwatch,tecnologia,210,4.5,82
+Camara web,tecnologia,75,4.0,59
+Tablet,tecnologia,480,4.7,91
+Lampara de escritorio,hogar,35,4.3,66
+Cojin decorativo,hogar,22,4.1,58
+Organizador de escritorio,hogar,28,4.4,71
+Licuadora,hogar,90,4.5,80
+Juego de sabanas,hogar,65,4.6,84
+Set de tazas,hogar,18,4.2,62
+Aspiradora,hogar,260,4.7,89
+Silla de oficina,hogar,340,4.6,86
+Mat de yoga,deportes,30,4.5,75
+Balon de futbol,deportes,25,4.4,81
+Mancuernas ajustables,deportes,150,4.6,88
+Botella deportiva,deportes,20,4.3,69
+Cuerda para saltar,deportes,15,4.1,64
+Zapatillas para correr,deportes,110,4.7,93
+Guantes de entrenamiento,deportes,32,4.2,67
+Mochila deportiva,deportes,70,4.5,83
+Novela de misterio,libros,18,4.6,89
+Libro de ciencia,libros,25,4.5,82
+Manual de cocina,libros,22,4.3,73
+Libro de historia,libros,28,4.4,77
+Coleccion de cuentos,libros,16,4.2,68
+Guia de jardineria,libros,20,4.1,61
+Introduccion a la programacion,libros,32,4.7,91
+Libro de fotografia,libros,27,4.5,79
